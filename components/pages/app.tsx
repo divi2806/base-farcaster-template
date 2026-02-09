@@ -32,7 +32,7 @@ export default function Home() {
 
   return (
     <SafeAreaContainer insets={context?.client.safeAreaInsets}>
-      <h1 className="text-3xl font-bold text-center">Harsh</h1>
+      <h1 className="text-3xl font-bold text-center">Divyansh</h1>
       <Navbar />
       <Demo />
     </SafeAreaContainer>

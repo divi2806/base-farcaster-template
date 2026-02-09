@@ -7,7 +7,6 @@ The template demonstrates all Mini App capabilities and lets you easily modify i
 You can use the following command to clone the Mini App template to your local machine:
 
 ```
-git clone https://github.com/harshshukla9/base-farcaster
 ```
 
 ### Install the dependencies
@@ -397,3 +396,9 @@ In this guide, you explored Farcaster Mini Apps — the simplest way to create e
 You also discovered the key capabilities of Mini Apps and how you can use this Base Sepolia Farcaster MiniApp Template to build your own decentralized applications with seamless wallet integration.
 
 For more details, check out the official Mini App documentation [here](https://miniapps.farcaster.xyz/) and Base documentation [here](https://docs.base.org/).
+
+
+
+app/page.tsx 
+app/components/pages/app.tsx
+app/.well-known/farcaster.json
